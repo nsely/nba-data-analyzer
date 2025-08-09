@@ -1,0 +1,11 @@
+# .gitignore
+# Fichiers de cache Python
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+.venv/
+env/
+
+# Dépendances
+/venv/
